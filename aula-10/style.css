@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f3f5f9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    background:white;
+    width:500px;
+    padding:30px;
+    border-radius:16px;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.formulario{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+input,
+select{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.botoes{
+    display:flex;
+    gap:10px;
+}
+
+button{
+    flex:1;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    color:white;
+    font-weight:bold;
+}
+
+button:first-child{
+    background:#3b82f6;
+}
+
+button:last-child{
+    background:#6b7280;
+}
+
+button:hover{
+    opacity:.9;
+}
+
+.resultado{
+    margin-top:25px;
+    padding:20px;
+    border-radius:10px;
+
+    background:#f5f5f5;
+    color:#333;
+
+    white-space:pre-line;
+
+    transition:0.3s;
+}
+
+.erro{
+    background:#ffe6e6;
+    color:#b30000;
+}
+
+.sucesso{
+    background:#e8fff0;
+    color:#0d7a33;
+}
